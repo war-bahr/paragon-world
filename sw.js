@@ -1,8 +1,8 @@
 /* Paragon World offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'paragon-world-v1-0';
+const CACHE = 'paragon-world-v1-1';
 const ASSETS = [
   "./",
-  "./assets/index-BDllSXVx.js",
+  "./assets/index-CDzVXjOd.js",
   "./assets/index-CIypa_dP.css",
   "./favicon.svg",
   "./icons/icon-192.png",
