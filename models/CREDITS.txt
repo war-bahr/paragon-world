@@ -1,0 +1,25 @@
+Paragon World v1.0 character assets (subset reused from Paragon City)
+
+Universal Base Characters - Quaternius - CC0 1.0 (public domain)
+  https://quaternius.com/packs/universalbasecharacters.html
+  https://quaternius.itch.io/universal-base-characters
+  (UBC bodies are not shipped in Paragon World; their bind-pose hip height is used to retarget the clips)
+
+Universal Animation Library - Quaternius - CC0 1.0
+  https://quaternius.com/packs/universalanimationlibrary.html
+  https://quaternius.itch.io/universal-animation-library
+  File: anim1.glb (subset of clips)
+
+Universal Animation Library 2 - Quaternius - CC0 1.0
+  https://quaternius.itch.io/universal-animation-library-2
+  File: anim2.glb (subset of clips)
+
+CC0: no attribution required; credited with thanks. Costumes, masks, clothing, cape, emblems and boss armour are
+painted / generated in-game on top of these models.
+
+v1.6 fantasy races
+Characters - Fantasy Races (free Standard version) - Quaternius - Quaternius Asset License (QAL) v1.0
+  https://quaternius.com/license.html  (free for commercial games, no credit required; not to be resold / redistributed as assets)
+  Files: orc_m.glb, orc_f.glb, elf_m.glb, elf_f.glb (re-encoded: 1024 WebP textures, meshopt, quantized; 'Size' shape key kept)
+Modular Character Outfits - Fantasy (free Standard version) - Quaternius - QAL v1.0
+  File: ranger_m.glb (Male Ranger outfit without the hood; same re-encode)
